@@ -23,13 +23,13 @@ export const About = () => {
             I'm a front-end engineer that specializes in{" "}
             <b>building clean, scalable UI systems</b> and enhancing user &
             developer experiences. <br />
-            <br />I received my engineering degree in{" "}
+            <br />I received my bachelor's degree in{" "}
             <b>Creative Technology and Design</b> at the University of Colorado
             Boulder, and went on to work as a{" "}
             <b> Software Engineer at a tech consulting firm in Denver, </b>
-            where I shipped production apps across web and mobile platforms and
-            helped <b>bring design thinking</b> into every stage of the
-            development process.
+            where I helped to transform legacy platforms and ship production
+            apps across web and mobile and <b>brought design thinking</b> into
+            every stage of the development process.
           </p>
 
           <div>
