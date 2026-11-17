@@ -1,0 +1,53 @@
+export const experimentsData = [
+  {
+    id: "yippee-sudoku",
+    title: "Yippee Sudoku!",
+    description:
+      "[In Progress] Sudoku project for playing sudoku (but making it cool)",
+    completionDate: "TBD",
+    githubRepoURL: "https://github.com/rachelmcminn/sudoku-game",
+    figmaURL: null,
+    liveURL: null,
+    role: "Developer",
+    madeAt: "personal",
+    builtWith: ["React", "Vite", "HTML", "CSS"],
+    type: "software",
+  },
+  {
+    id: "my-portfolio-v1",
+    title: "My Portfolio",
+    description:
+      "Personal portfolio project for showcasing my previous work and projects (and what you're currently viewing!).",
+    completionDate: "TBD",
+    githubRepoURL: "https://github.com/rachelmcminn/my-portfolio",
+    figmaURL: null,
+    liveURL: "https://rachelmcminn.com",
+    role: "Developer",
+    madeAt: "personal",
+    highlights: [],
+    builtWith: ["React", "Vite", "HTML", "CSS"],
+    impact: "",
+    type: "software",
+  },
+  {
+    id: "gremlinizer",
+    title: "The Gremlinizer",
+    description:
+      "A fast-paced multiplayer word game where players race against the clock to type words before gremlins sabotage their letters.",
+    completionDate: "May 2022",
+    githubRepoURL: "https://github.com/rachelmcminn/gremlinizer",
+    figmaURL: null,
+    liveURL: null,
+    role: "Developer [CU ATLAS Capstone Project]",
+    madeAt: "CU Boulder",
+    highlights: [
+      "Implemented real-time multiplayer functionality using WebSockets",
+      "Designed custom audio effects and animations for gremlin interactions",
+      "Built responsive game UI with CSS animations and transitions",
+      "Created game logic for word validation and scoring system",
+    ],
+    builtWith: ["Node.js", "JavaScript", "HTML", "CSS", "Websockets"],
+    impact: "Capstone project for university",
+    type: "all",
+  },
+];

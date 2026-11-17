@@ -35,6 +35,9 @@ body {
   font-family: "Figtree", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
+}
+
+body {
   overflow-x: hidden;
 }
 
@@ -324,7 +327,6 @@ div#home {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  margin-top: 40px;
 }
 
 #home img {
@@ -352,6 +354,40 @@ div#home {
   font-size: 16px;
   font-weight: 300;
   margin: 8px 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.hero-more {
+  text-underline-offset: 0.25em;
+  font-weight: 400;
+}
+
+.hero-more-secondary {
+  opacity: 0.85;
+  text-underline-offset: 0.25em;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero-more:hover {
+  opacity: 1;
+}
+
+.hero-more span {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.hero-more:hover span {
+  transform: translateY(3px);
 }
 
 /* --------------------- projects ----------------------- */
@@ -415,6 +451,28 @@ div#home {
 
 #about-me-text > p {
   margin-top: 0;
+}
+
+/* ---------------------- photography -----------------------*/
+.content-section.photography {
+  width: 100%;
+  padding-top: 7rem; /* clears the fixed nav */
+  padding-bottom: 3rem;
+}
+
+.gallery {
+  columns: 280px;
+  column-gap: 16px;
+  margin-top: 24px;
+  padding: 0 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 16px;
+  border-radius: 24px; /* matches .headshot */
 }
 
 /*---------------------- contact ---------------------*/
@@ -495,6 +553,10 @@ a.footer-contact-link:hover {
     padding: 3em 0em;
     height: 100%;
     box-sizing: border-box;
+  }
+
+  .content-section.photography {
+    padding-top: 9rem;
   }
 
   /* scroll stuff */
@@ -891,5 +953,65 @@ a.footer-contact-link:hover {
 
   a.footer-contact-link:hover {
     font-weight: 500;
+  }
+}
+
+/* ---------------- hamburger menu (below 1024px) ---------------- */
+
+.nav-menu {
+  display: contents;
+}
+
+@media (max-width: 1023px) {
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    color: var(--nav-link-color);
+    cursor: pointer;
+    padding: 0;
+    position: relative;
+    z-index: 31; /* stays above the drawer so it can close it */
+  }
+
+  /* da slide-out drawer */
+  .nav-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 78vw;
+    height: 100dvh;
+    box-sizing: border-box;
+    padding: 5rem 2rem 2rem;
+    background-color: var(--body-background);
+    border-left: 1px solid rgba(254, 206, 241, 0.15);
+    z-index: 30;
+    transform: translateX(100%);
+    visibility: hidden; /* keeps hidden links out of tab order */
+    transition:
+      transform 0.3s ease-in-out,
+      visibility 0.3s;
+  }
+
+  .nav-menu.open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  a.nav-link {
+    font-size: 20px;
+  }
+
+  .social-links {
+    gap: 16px;
   }
 }

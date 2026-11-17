@@ -1,14 +1,15 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
-import "./App.css";
 import "./index.css";
 import { LoadingScreen } from "./components/LoadingScreen";
 import { Navbar } from "./components/MainPage/Nav";
 import { Home } from "./components/MainPage/Home";
 import { About } from "./components/MainPage/About";
 import { Projects } from "./components/MainPage/Projects";
-import { Footer } from "./components/MainPage/Footer";
+import { Footer } from "./components/Footer";
 import { FadeSection } from "./components/MainPage/FadeSection";
+import { Photography } from "./pages/Photography";
+import { Experiments } from "./components/MainPage/Experiments";
 
 const MainPage = () => (
   <div className="main-content">
@@ -21,7 +22,9 @@ const MainPage = () => (
     <FadeSection>
       <Projects />
     </FadeSection>
-    <Footer />
+    <FadeSection>
+      <Experiments />
+    </FadeSection>
   </div>
 );
 
@@ -72,7 +75,11 @@ function App() {
         {isLoaded && (
           <div>
             <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
-            <MainPage />
+            <Routes>
+              <Route path="/" element={<MainPage />} />
+              <Route path="/photography" element={<Photography />} />
+            </Routes>
+            <Footer />
           </div>
         )}
       </div>

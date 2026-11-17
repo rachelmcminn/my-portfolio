@@ -42,9 +42,9 @@ export const About = () => {
           </div>
 
           <p>
-            Outside of software development I am working towards becoming a yoga
-            instructor, reading nature books, and playing video games (and
-            sometimes streaming them too!).
+            Outside of work I am cooking lots of seasonal meals, practicing yoga
+            daily, reading nature books, and playing video games (and sometimes
+            streaming them too!).
           </p>
 
           <a

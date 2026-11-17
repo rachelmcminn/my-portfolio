@@ -9,6 +9,7 @@ const ProjectCard = ({
   figmaURL,
   liveURL,
   appleStoreURL,
+  type,
 }) => {
   return (
     <div className="project-card">

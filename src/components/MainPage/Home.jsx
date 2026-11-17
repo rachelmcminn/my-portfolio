@@ -1,4 +1,6 @@
 import spadeBlue from "../../assets/img/spade-blue.png";
+import { Link } from "react-router-dom";
+import Button from "../Button/Button";
 
 export const Home = () => {
   return (
@@ -13,6 +15,14 @@ export const Home = () => {
         I'm a problem solver at heart and a lifelong observer of human nature. I
         strive to create online spaces that are intuitive, accessible and
         enjoyable to experience.
+      </div>
+      <div className="hero-actions">
+        <Link to="/#about" className="hero-more">
+          read more about me <span aria-hidden="true">↓</span>
+        </Link>
+        <Link to="/#projects" className="hero-more-secondary">
+          <i>or view my work</i>
+        </Link>
       </div>
     </div>
   );
