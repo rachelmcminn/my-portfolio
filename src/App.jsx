@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/next";
 import "./index.css";
 import { LoadingScreen } from "./components/LoadingScreen";
 import { Navbar } from "./components/MainPage/Nav";
@@ -25,6 +26,7 @@ const MainPage = () => (
     <FadeSection>
       <Experiments />
     </FadeSection>
+    <Analytics />
   </div>
 );
 
